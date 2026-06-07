@@ -1,0 +1,35 @@
+[
+  { "id": 1, "name": "Paddy Seeds BPT 5204", "desc": "High yield rice variety", "img": "/images/paddy5204.jpg", "category": "seeds" },
+  { "id": 2, "name": "Paddy Seeds IR64", "desc": "Popular rice variety", "img": "/images/paddyIR64.jpg", "category": "seeds" },
+  { "id": 3, "name": "Wheat Seeds HD 2967", "desc": "Premium wheat seeds", "img": "/images/wheat2967.jpg", "category": "seeds" },
+  { "id": 4, "name": "Maize Hybrid Seeds", "desc": "High productivity maize", "img": "/images/maize.jpg", "category": "seeds" },
+  { "id": 5, "name": "Cotton Bt Seeds", "desc": "High resistance cotton", "img": "/images/cotton.jpg", "category": "seeds" },
+  { "id": 6, "name": "Sunflower Seeds", "desc": "Oil-rich seeds", "img": "/images/sunflower.jpg", "category": "seeds" },
+  { "id": 7, "name": "Groundnut Seeds", "desc": "High oil content variety", "img": "/images/groundnut.jpg", "category": "seeds" },
+  { "id": 8, "name": "Soybean Seeds", "desc": "Protein-rich crop", "img": "/images/soybean.jpg", "category": "seeds" },
+  { "id": 9, "name": "Tomato Hybrid Seeds", "desc": "High yield vegetables", "img": "/images/tomato.jpg", "category": "seeds" },
+  { "id": 10, "name": "Chilli Seeds Hybrid", "desc": "Spicy high-yield chilli", "img": "/images/chilli.jpg", "category": "seeds" },
+
+
+  { "id": 21, "name": "Urea Fertilizer", "desc": "Nitrogen rich fertilizer", "img": "/images/urea.jpg", "category": "fertilizers" },
+  { "id": 22, "name": "DAP Fertilizer", "desc": "Phosphorus fertilizer", "img": "/images/dap.jpg", "category": "fertilizers" },
+  { "id": 23, "name": "NPK 20-20-20", "desc": "Balanced nutrients", "img": "/images/npk20.jpg", "category": "fertilizers" },
+  { "id": 24, "name": "NPK 19-19-19", "desc": "Multi-purpose fertilizer", "img": "/images/npk19.jpg", "category": "fertilizers" },
+  { "id": 25, "name": "Organic Compost", "desc": "Eco-friendly fertilizer", "img": "/images/organic cp.jpg", "category": "fertilizers" },
+  { "id": 26, "name": "Vermicompost", "desc": "Natural soil enhancer", "img": "/images/vermicompost.jpg", "category": "fertilizers" },
+  { "id": 27, "name": "Potash Fertilizer", "desc": "Improves crop strength", "img": "/images/potash.jpg", "category": "fertilizers" },
+  { "id": 28, "name": "Zinc Sulphate", "desc": "Micronutrient fertilizer", "img": "/images/zincsulphate.jpg", "category": "fertilizers" },
+  { "id": 29, "name": "Calcium Nitrate", "desc": "Enhances plant growth", "img": "/images/calciumnitrate.jpg", "category": "fertilizers" },
+  { "id": 30, "name": "Magnesium Sulphate", "desc": "Improves photosynthesis", "img": "/images/magnesiumsulphate.jpg", "category": "fertilizers" },
+
+  { "id": 31, "name": "Neem Oil", "desc": "Natural pesticide", "img": "/images/neem.jpg", "category": "pesticides" },
+  { "id": 32, "name": "Chlorpyrifos", "desc": "Insecticide", "img": "/images/chlorpyrifos.jpg", "category": "pesticides" },
+  { "id": 33, "name": "Imidacloprid", "desc": "Systemic insecticide", "img": "/images/imidasecure.jpg", "category": "pesticides" },
+  { "id": 34, "name": "Glyphosate", "desc": "Herbicide", "img": "/images/glyphosate.jpg", "category": "pesticides" },
+  { "id": 35, "name": "Carbendazim", "desc": "Fungicide", "img": "/images/carbendazim.jpg", "category": "pesticides" },
+  { "id": 36, "name": "Mancozeb", "desc": "Protective fungicide", "img": "/images/mancozeb.jpg", "category": "pesticides" },
+  { "id": 37, "name": "Cypermethrin", "desc": "Insecticide spray", "img": "/images/cythrin.jpg", "category": "pesticides" },
+  { "id": 38, "name": "Atrazine", "desc": "Weed control", "img": "/images/atrazid.jpg", "category": "pesticides" },
+  { "id": 39, "name": "Pendimethalin", "desc": "Pre-emergence herbicide", "img": "/images/pendimethaline.jpg", "category": "pesticides" },
+ { "id": 40, "name": "Acephate", "desc": "Broad spectrum insecticide", "img": "/images/acephate.jpg", "category": "pesticides" }
+]
